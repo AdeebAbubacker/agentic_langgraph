@@ -1,0 +1,38 @@
+STRUCTURE WE FOLLOW
+
+START -> CHATBOT -> LLM+PROMPT -> O/P
+
+-----------------------------------------------------------------------------------
+
+REDUCERS -> Used to append data in LIST
+
+
+Request -> chatBoot should have tool api callif they dont have much info -> 
+Toolnote -> Response
+
+TAVILY SEARCH IS AN EX, Its like internet serach
+-----------------------------------------------------------------------------------
+
+
+IN LLM AGENT 
+
+LLM -> Will communicate with TAVILY for better performance its called reactive agent
+    <-
+
+In REACT AGENT there is 3 KEY WORDS
+
+(i) ACT
+(ii)Observe
+(iii)Reason
+
+
+Becuase of this reason GEN AI become popular
+
+
+
+
+
+
+
+
+
