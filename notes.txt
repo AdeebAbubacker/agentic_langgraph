@@ -28,6 +28,38 @@ In REACT AGENT there is 3 KEY WORDS
 
 Becuase of this reason GEN AI become popular
 
+-------------------------------------------------------------------------
+Langarph has memorycheckpoint to save data to save to our LLM
+
+We split into 3 Parts
+
+1. Langarph Fundamentals
+
+(i)  Build Basic chatBot
+(ii) Tools,Multiple Tools
+(iii) Adding Memory
+(iv)  Add human in the loop
+(v)  Streaming Technique
+(vi) MCP -> Scratch
+
+
+2. Advanced Langgraph
+
+(i) Workflows and Agents
+(ii) Multi Agents
+(iii) Functional api
+(iv) Debugging and monitoring
+
+3. Langarph Agents
+
+(i) LLMOPS PIPELINE
+(ii) DEPLOYEMNTS
+(iii) LLM EVALUATION
+
+
+-------------------------------------------------------------------------
+
+Plz Note -> IN GEN AI, AGENTIC AI -> Debugging and monitoring is must
 
 
 
