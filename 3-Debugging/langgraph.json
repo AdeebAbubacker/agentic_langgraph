@@ -1,5 +1,6 @@
 {
-    "dependencies":["."],
+    "dependencies": [".."],
+    "python_version": "3.13",
     "graphs":{
         "tool_agent":"./agent.py:tool_agent"
     },
